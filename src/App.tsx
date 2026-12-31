@@ -136,7 +136,7 @@ export default function App() {
               <Bot className="w-4 h-4" />
             </div>
             <div>
-              <span className="text-sm font-bold text-white tracking-tight h-full">HaxtanxWA</span>
+              <span className="text-sm font-bold text-white tracking-tight h-full">CobraWA</span>
               <span className="text-[9px] uppercase font-bold text-[#25D366] bg-[#25D366]/10 px-1.5 py-0.5 rounded ml-2 border border-[#25D366]/25 font-mono">Loader v2.4</span>
             </div>
           </div>
@@ -180,7 +180,7 @@ export default function App() {
               WhatsApp Bot Profiles Dashboard
             </h1>
             <p className="text-xs text-gray-400 max-w-2xl leading-relaxed mb-6 font-sans">
-              Create Haxtanx Server Loader Profile and Link with whatsapp Through Pair code & Scan QR & Manage Bot both from whatsapp and Bot Dashboard
+              Create Cobra Server Loader Profile and Link with whatsapp Through Pair code & Scan QR & Manage Bot both from whatsapp and Bot Dashboard
             </p>
             <button
               onClick={() => setShowCreateModal(true)}
@@ -261,7 +261,7 @@ export default function App() {
                 <Bot className="w-12 h-12 text-[#262626] animate-pulse mb-3" />
                 <h3 className="text-sm font-bold text-white mb-1">No Bot Configurations Found</h3>
                 <p className="text-xs text-gray-500 max-w-sm mb-4 leading-normal font-sans">
-                  Create your first Haxtanx WhatsApp bot configuration profile.
+                  Create your first Cobra WhatsApp bot configuration profile.
                 </p>
                 <button
                   onClick={() => setShowCreateModal(true)}
