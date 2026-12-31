@@ -160,19 +160,8 @@ function readLinesFromFile(filePath: string): string[] {
 
 // Generate stylized random watermarks
 const WATERMARKS = [
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 Cobra ⚡",
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝙀𝙑 𝘿𝘼𝘿 Cobra 👑",
-  "> 𝘿𝙀𝙑 𝘽𝙔 Cobra 𝙋𝘼𝙋𝘼 🕷",
-  "> 𝙃𝘼𝙓𝙏𝘼𝙉𝙓 𝙇𝙊𝘼𝘿𝙀𝙍 𝙑1 𝘽𝙔 𝘿𝘼𝘿𝘿𝙔 Cobra ⋆༺𓆩☠︎︎𓆪༻⋆",
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 𝙔𝙐𝙑𝙍𝘼𝙅 😝",
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 𝙀𝙍𝙄𝘾 😋",
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝙑𝙆 𝘿𝘼𝘿𝘿𝙔 😘",
-  "> 𝑭𝑬𝑬𝑳 𝒀𝑶𝑼𝑹 𝑫𝑨𝑫𝑫𝒀 𝑪𝑶𝑩𝑹𝑨 ᰔ",
-  "> 𝑲𝑯𝑼𝑲𝑼 𝙆𝙄 𝘾𝙃𝙐𝙏 𝙆𝘼 𝙋𝙄𝙔𝘼𝙎𝘼 𝑪𝑶𝑩𝑹𝑨 𝙃𝙐𝙉 🥴",
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 𝑻𝑯𝑼𝑵𝑫𝑬𝑹⚡",
-  "> 𝑷𝑶𝑾𝑬𝑹𝑬𝑫 𝑩𝒀 𝑫𝑨𝑫𝑫𝒀 𝑻𝑯𝑼𝑵𝑫𝑬𝑹 ⚡",
-  "> 𝘼𝙍𝙎𝙃𝙄 𝙆𝙄 𝘾𝙃𝙐𝙏 𝙆𝘼 𝙋𝙄𝙔𝘼𝙎𝘼 𝙀𝙍𝙄𝘾 𝙃𝙐𝙉 🥴",
-  "> 𝙔𝘼𝙈𝙄𝙆𝙊 𝙆𝙄 𝙈𝘼𝘼 𝘾𝙃𝙊𝘿 𝘿𝙐𝙉 𝙔𝙐𝙑𝙍𝘼𝙅 𝙃𝙐𝙉 🥵"
+  "`ARSHI KI CHUT KA PIYASA IS HERE 🥵💦`",
+  "`KHUKU R4NDY KA BHOSDA PHARNE WALA DARINDA 🤬`"
 ];
 function getRandomWatermark(): string {
   return WATERMARKS[Math.floor(Math.random() * WATERMARKS.length)];
@@ -766,7 +755,7 @@ export class WhatsAppBotInstance {
       const haters = config.haterNames || [];
       if (haters.length === 0) {
         await this.addLog('warn', 'Hax spam: No active hater names registered.');
-        await this.sock.sendMessage(chatJid, { text: '⚠️ [HAXTANX WA Admin] Please register at least one hater first using %addhater <name>' });
+        await this.sock.sendMessage(chatJid, { text: '⚠️ [DADDY COBRA] Please register at least one hater first using %addhater <name>' });
         this.isHaxRunning = false;
         return;
       }
@@ -815,7 +804,7 @@ export class WhatsAppBotInstance {
     try {
       if (this.lpcTargets.length === 0) {
         await this.addLog('warn', 'LPC spam: No targets to mention.');
-        await this.sock.sendMessage(chatJid, { text: '⚠️ [HAXTANX BOT] LPC targets list is empty. Mention a user via .lpc @user' });
+        await this.sock.sendMessage(chatJid, { text: '⚠️ [COBRA BOT] LPC targets list is empty. Mention a user via .lpc @user' });
         this.isLpcRunning = false;
         return;
       }
@@ -990,7 +979,7 @@ export class WhatsAppBotInstance {
         const activePrefix = config.prefix || '%';
         const watermark = getRandomWatermark();
         const helpText = `╔══════════════════════════╗\n` +
-          `   👑  *𝙃𝘼𝙓𝙏𝘼𝙉𝙓 𝙇𝙊𝘼𝘿𝙀𝙍 𝘽𝙊𝙏*  👑   \n` +
+          `   『 𝑪𝑶𝑩𝑹𝑨 𝑳𝑶𝑨𝑫𝑬𝑹 』   \n` +
           `      *𝖣𝖤V𝖤𝖫𝖮𝖯𝖤𝖣 𝖡𝖸 𝖣𝖠𝖣𝖣𝖸 Cobra*       \n` +
           `╚══════════════════════════╝\n\n` +
           `🛡️ *ᴀᴄᴛɪᴠᴇ ᴘʀᴇғɪx:*  \`${activePrefix}\`\n\n` +
