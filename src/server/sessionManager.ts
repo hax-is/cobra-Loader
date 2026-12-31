@@ -979,10 +979,8 @@ export class WhatsAppBotInstance {
       case 'help': {
         const activePrefix = config.prefix || '%';
         const watermark = getRandomWatermark();
-        const helpText = `╔══════════════════════════╗\n` +
-          `   『 𝑪𝑶𝑩𝑹𝑨 𝑳𝑶𝑨𝑫𝑬𝑹 』   \n` +
-          `      *𝖣𝖤V𝖤𝖫𝖮𝖯𝖤𝖣 𝖡𝖸 𝖣𝖠𝖣𝖣𝖸 Cobra*       \n` +
-          `╚══════════════════════════╝\n\n` +
+        const helpText = `
+          `   『 𝑪𝑶𝑩𝑹𝑨 𝑳𝑶𝑨𝑫𝑬𝑹 』  \n` + 
           `🛡️ *ᴀᴄᴛɪᴠᴇ ᴘʀᴇғɪx:*  \`${activePrefix}\`\n\n` +
           `👥 *⚙️ 𝘾𝙊𝙉𝙏𝙍𝙊𝙇 & 𝙎𝙀𝙏𝙏𝙄𝙉𝙂𝙎:*\n` +
           `◽ \`${activePrefix}help\` - Displays this guide\n` +
