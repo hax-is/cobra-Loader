@@ -906,7 +906,7 @@ export class WhatsAppBotInstance {
           status: 'Connecting',
           botEnabled: true,
           botMode: 'all',
-          processFromMe: false,
+          processFromMe: true,
           delays: {
             ment: 10,
             leak: 30,
