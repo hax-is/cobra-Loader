@@ -74,7 +74,7 @@ export default function App() {
         status: 'Disconnected',
         botMode: 'all',
         botEnabled: true,
-        processFromMe: false,
+        processFromMe: true,
         delays: { ment: 10, leak: 30 },
         stats: { msgs: 0, replies: 0, cmds: 0, start: Date.now() },
         allowedGroups: null,
