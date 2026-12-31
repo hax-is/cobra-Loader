@@ -161,7 +161,8 @@ function readLinesFromFile(filePath: string): string[] {
 // Generate stylized random watermarks
 const WATERMARKS = [
   "`ARSHI KI CHUT KA PIYASA IS HERE 🥵💦`",
-  "`KHUKU R4NDY KA BHOSDA PHARNE WALA DARINDA 🤬`"
+  "`KHUKU R4NDY KA BHOSDA PHARNE WALA DARINDA 🤬`",
+  "`COBRA DADDY KO FEEL KR RANDIKE `"
 ];
 function getRandomWatermark(): string {
   return WATERMARKS[Math.floor(Math.random() * WATERMARKS.length)];
