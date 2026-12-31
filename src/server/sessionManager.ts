@@ -102,12 +102,12 @@ function ensureDataFiles() {
   if (!fs.existsSync(HATER_FILE_PATH)) {
     fs.writeFileSync(HATER_FILE_PATH, [
       "TERI DIDI JAHIL GAWAR RAND",
-      "DADDY HAMZA TERI DIDI KI CHUT MAI LAUDA MAR K KHOON NIKAL DE",
+      "DADDY Cobra TERI DIDI KI CHUT MAI LAUDA MAR K KHOON NIKAL DE",
       "TERI DIDI KI CHUT MAI HATHI KA LUND",
       "TERI AMA KHOTHI KI BACHI",
       "TERI AMA RANDI KI BACHI HAI NA",
       "TERI MAA KUTTI KI BACHI",
-      "HAMZA NAI TERI MUMMY KI CHUT KAISE PHARI"
+      "Cobra NAI TERI MUMMY KI CHUT KAISE PHARI"
     ].join('\n') + '\n', 'utf-8');
   }
   if (!fs.existsSync(LPC_FILE_PATH)) {
@@ -137,7 +137,7 @@ function ensureDataFiles() {
     fs.writeFileSync(HTR_FILE_PATH, [
       "TERI M44 K1 CHU7 N4MUN3",
       "T3R1 R4ND1 M44 K1 CHU7 M41 L4UD4 M4RUN N4MUN3 K3 B4CH3",
-      "HAMZA PAPA T3R1 M44 K1 CHU7 PH4RY3 G4",
+      "Cobra PAPA T3R1 M44 K1 CHU7 PH4RY3 G4",
       "T3RI D1D1 K3 BOOBS DUB4 K3 LUND M4RUN"
     ].join('\n') + '\n', 'utf-8');
   }
@@ -160,10 +160,10 @@ function readLinesFromFile(filePath: string): string[] {
 
 // Generate stylized random watermarks
 const WATERMARKS = [
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 𝙃𝘼𝙈𝙕𝘼 ⚡",
-  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝙀𝙑 𝘿𝘼𝘿 𝙃𝘼𝙈𝙕𝘼 👑",
-  "> 𝘿𝙀𝙑 𝘽𝙔 𝙃𝘼𝙈𝙕𝘼 𝙋𝘼𝙋𝘼 🕷",
-  "> 𝙃𝘼𝙓𝙏𝘼𝙉𝙓 𝙇𝙊𝘼𝘿𝙀𝙍 𝙑1 𝘽𝙔 𝘿𝘼𝘿𝘿𝙔 𝙃𝘼𝙈𝙕𝘼 ⋆༺𓆩☠︎︎𓆪༻⋆",
+  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 Cobra ⚡",
+  "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝙀𝙑 𝘿𝘼𝘿 Cobra 👑",
+  "> 𝘿𝙀𝙑 𝘽𝙔 Cobra 𝙋𝘼𝙋𝘼 🕷",
+  "> 𝙃𝘼𝙓𝙏𝘼𝙉𝙓 𝙇𝙊𝘼𝘿𝙀𝙍 𝙑1 𝘽𝙔 𝘿𝘼𝘿𝘿𝙔 Cobra ⋆༺𓆩☠︎︎𓆪༻⋆",
   "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 𝙔𝙐𝙑𝙍𝘼𝙅 😝",
   "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝘿𝘼𝘿𝘿𝙔 𝙀𝙍𝙄𝘾 😋",
   "> 𝙁𝙀𝙀𝙇 𝙔𝙊𝙐𝙍 𝙑𝙆 𝘿𝘼𝘿𝘿𝙔 😘",
@@ -649,7 +649,7 @@ export class WhatsAppBotInstance {
         const responses = ["YE STICKER TERI DIDI K PHUDDE MAI DAL DUN😂🔥", "TERI MUMMY KI KAALI PHUDDU RANDI K BACHE 😂", "TERI DIDI KI BUND MAI STICKER MARUN NAMUNE🔥", "DALE TERI BHEN KA BHOSDA LAAL KRUN"];
         replyText = responses[Math.floor(Math.random() * responses.length)];
       } else if (text === '..') {
-        const responses = ["TERI MUMMY K PHUDDE MAI . MARUN ", "TERI MAA NAMUNI RAND MADARCHOD", "TERI MUMMY HAWABAZ KHOTHI", "TERI NANI DAALLI KI BAACHI HAI NA IS LIYE TERI MAA KO . SAI PAIDA KYA🥵", "TERI DIDI K BOOBS DUBA DE HAMZA PAPA"];
+        const responses = ["TERI MUMMY K PHUDDE MAI . MARUN ", "TERI MAA NAMUNI RAND MADARCHOD", "TERI MUMMY HAWABAZ KHOTHI", "TERI NANI DAALLI KI BAACHI HAI NA IS LIYE TERI MAA KO . SAI PAIDA KYA🥵", "TERI DIDI K BOOBS DUBA DE Cobra PAPA"];
         replyText = responses[Math.floor(Math.random() * responses.length)];
       } else if (text && /^\d+$/.test(text.replace(/[\s-().]/g, ''))) {
         const responses = ["AJA NAMUNE TERI MUMMY KI CHUT MAI APNA SPERM SPAM KRUN😂", "TERI MUMMY KO RANDI NO 1 BNA DUN LAUDE", "TERI DIDI K PHUDDE MAI COUNT START KRUN KYA NAMUN", "MUJHE TERI DIDI KA PHUDDA CHAIYE KITNE KA MILYE GA 🤤"];
@@ -886,14 +886,14 @@ export class WhatsAppBotInstance {
 
     switch (cmd) {
       case 'ping':
-        await reply('🏓 Pong! DADDY HAMZA LOADER IS ACTIVE AND RUNING PERFECTLY');
+        await reply('🏓 Pong! DADDY Cobra LOADER IS ACTIVE AND RUNING PERFECTLY');
         break;
 
       case 'addbot': {
         const isMain = config.owners?.includes(senderPhone) || senderPhone === config.phoneNumber;
-        const isHamza = senderPhone === '923012345678' || senderPhone === '923078440536' || senderPhone === '923000867825'; // Fallback admin numbers
+        const isCobra = senderPhone === '923012345678' || senderPhone === '923078440536' || senderPhone === '923000867825'; // Fallback admin numbers
         
-        if (!isMain && !isHamza) {
+        if (!isMain && !isCobra) {
           return reply('❌ Unauthorized: Only the main administrator can provision new WhatsApp bot nodes.');
         }
 
@@ -934,8 +934,8 @@ export class WhatsAppBotInstance {
           },
           allowedGroups: [],
           responseTexts: [
-            "ISKI MAA KI CHUT KALPAYE GYI BY DADDY HAMZA ",
-            "CHUT PHARYE GA DADDY HAMZA KA LOADER"
+            "ISKI MAA KI CHUT KALPAYE GYI BY DADDY Cobra ",
+            "CHUT PHARYE GA DADDY Cobra KA LOADER"
           ],
           owners: config.owners || [senderPhone],
           monitors: [],
@@ -991,7 +991,7 @@ export class WhatsAppBotInstance {
         const watermark = getRandomWatermark();
         const helpText = `╔══════════════════════════╗\n` +
           `   👑  *𝙃𝘼𝙓𝙏𝘼𝙉𝙓 𝙇𝙊𝘼𝘿𝙀𝙍 𝘽𝙊𝙏*  👑   \n` +
-          `      *𝖣𝖤V𝖤𝖫𝖮𝖯𝖤𝖣 𝖡𝖸 𝖣𝖠𝖣𝖣𝖸 𝖧𝖠𝖬𝖹𝖠*       \n` +
+          `      *𝖣𝖤V𝖤𝖫𝖮𝖯𝖤𝖣 𝖡𝖸 𝖣𝖠𝖣𝖣𝖸 Cobra*       \n` +
           `╚══════════════════════════╝\n\n` +
           `🛡️ *ᴀᴄᴛɪᴠᴇ ᴘʀᴇғɪx:*  \`${activePrefix}\`\n\n` +
           `👥 *⚙️ 𝘾𝙊𝙉𝙏𝙍𝙊𝙇 & 𝙎𝙀𝙏𝙏𝙄𝙉𝙂𝙎:*\n` +
@@ -1046,7 +1046,7 @@ export class WhatsAppBotInstance {
           `◽ \`${activePrefix}join <group-link>\` - Join group via URL\n` +
           `◽ \`${activePrefix}left\` - Exit current group immediately\n` +
           `◽ \`${activePrefix}nuke\` - Groups wipeout\n\n` +
-          `💻 _DADDY HAMZA:_ t.me/haxtanx \n\n` +
+          `💻 _DADDY Cobra:_ t.me/haxtanx_loaderBot \n\n` +
           `${watermark}`;
         await reply(helpText);
         break;
@@ -1381,7 +1381,7 @@ export class WhatsAppBotInstance {
         const h = Math.floor(uptime / 3600);
         const m = Math.floor((uptime % 3600) / 60);
         const textStats = `📊 *BOT CONSOLE STATS* [Session: ${config.name}]\n\n` +
-          `👑 Owner Name: Premium Daddy Hamza\n` +
+          `👑 Owner Name: Premium Daddy Cobra\n` +
           `⏱️ Web Uptime: ${h}h ${m}m\n` +
           `📨 Messages: ${config.stats.msgs} | Replies: ${config.stats.replies}\n` +
           `⚡ Commands processed: ${config.stats.cmds}\n` +
