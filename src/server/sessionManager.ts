@@ -771,7 +771,7 @@ export class WhatsAppBotInstance {
       const rawText = spamLines[Math.floor(Math.random() * spamLines.length)];
 
       const watermark = getRandomWatermark();
-      const textToSend = `*${activeHater}* ${rawText};
+      const textToSend = `*${activeHater}* *${rawText}*;`
 
       await this.sock.sendMessage(chatJid, { text: textToSend });
       await this.addLog('success', `Hax spam sent targeting ${activeHater}`);
