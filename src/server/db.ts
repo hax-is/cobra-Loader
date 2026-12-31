@@ -5,8 +5,8 @@ import { BotSession, LogEntry } from '../types.js';
 
 const { Pool } = pg;
 
-export const ADMIN_USERNAME = 'haxtanx';
-export const ADMIN_PASSWORD = 'papa%hamza';
+export const ADMIN_USERNAME = 'cobra';
+export const ADMIN_PASSWORD = 'sexy%cobra';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
 if (!fs.existsSync(DATA_DIR)) {
